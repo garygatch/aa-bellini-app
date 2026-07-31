@@ -1,0 +1,55 @@
+{
+  "type": "custom-component",
+  "name": "info-card",
+  "description": "## Info Card\nA simple card component that displays an 'About Us' heading.",
+  "children": [
+    {
+      "name": "div",
+      "classList": [
+        "p-6",
+        "bg-white",
+        "rounded-lg",
+        "shadow-sm",
+        "border",
+        "border-gray-200"
+      ],
+      "layout": {
+        "container": {
+          "type": "box",
+          "orientation": "column",
+          "crossAxisAlignment": "flex-start",
+          "gap": "16px"
+        }
+      },
+      "children": [
+        {
+          "name": "h2",
+          "classList": [
+            "text-xl",
+            "font-semibold",
+            "text-gray-900"
+          ],
+          "layout": {
+            "cell": {
+              "type": "box-item",
+              "growFactor": 0,
+              "shrinkFactor": 0,
+              "mainSize": "auto"
+            }
+          },
+          "children": [
+            {
+              "name": "text",
+              "textContent": "About Us",
+              "evaluate": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "bindings": [],
+  "modules": [],
+  "styles": []
+}

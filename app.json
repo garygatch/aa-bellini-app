@@ -1,0 +1,48 @@
+{
+  "name": "aa",
+  "type": "app",
+  "defaultPage": "home",
+  "config": {
+    "config": {
+      "parameters": [],
+      "script": ""
+    },
+    "modules": [],
+    "properties": {
+      "version": "1.0.0-SNAPSHOT"
+    },
+    "environments": [],
+    "themes": [],
+    "auth": {
+      "enabled": false,
+      "mockedUserAccounts": []
+    }
+  },
+  "directories": {
+    "assets": [],
+    "components": [],
+    "pages": [],
+    "scripts": [],
+    "services": [],
+    "stylesheets": [
+      {
+        "id": "2y_nPslKgN66Q6sEqlqti",
+        "name": "dir"
+      },
+      {
+        "id": "v2bNWFC2PbX6zMlG7hnUi",
+        "name": "inner",
+        "parentDirectoryId": "2y_nPslKgN66Q6sEqlqti"
+      }
+    ]
+  },
+  "localStylesheets": [
+    {
+      "path": "index.css"
+    },
+    {
+      "path": "dir/inner/modal.css",
+      "parentDirectoryId": "v2bNWFC2PbX6zMlG7hnUi"
+    }
+  ]
+}
